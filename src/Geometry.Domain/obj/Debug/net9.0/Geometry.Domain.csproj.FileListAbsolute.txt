@@ -1,0 +1,11 @@
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/bin/Debug/net9.0/Geometry.Domain.deps.json
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/bin/Debug/net9.0/Geometry.Domain.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/bin/Debug/net9.0/Geometry.Domain.pdb
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/obj/Debug/net9.0/Geometry.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/obj/Debug/net9.0/Geometry.Domain.AssemblyInfoInputs.cache
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/obj/Debug/net9.0/Geometry.Domain.AssemblyInfo.cs
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/obj/Debug/net9.0/Geometry.Domain.csproj.CoreCompileInputs.cache
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/obj/Debug/net9.0/Geometry.Domain.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/obj/Debug/net9.0/refint/Geometry.Domain.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/obj/Debug/net9.0/Geometry.Domain.pdb
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/obj/Debug/net9.0/ref/Geometry.Domain.dll

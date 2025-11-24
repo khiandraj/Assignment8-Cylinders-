@@ -1,0 +1,15 @@
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/bin/Debug/net9.0/Geometry.Infrastructure.deps.json
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/bin/Debug/net9.0/Geometry.Infrastructure.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/bin/Debug/net9.0/Geometry.Infrastructure.pdb
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/bin/Debug/net9.0/Geometry.Domain.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/bin/Debug/net9.0/Geometry.Domain.pdb
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.csproj.AssemblyReference.cache
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.AssemblyInfoInputs.cache
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.AssemblyInfo.cs
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.91CFF9ED.Up2Date
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/refint/Geometry.Infrastructure.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.pdb
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/ref/Geometry.Infrastructure.dll

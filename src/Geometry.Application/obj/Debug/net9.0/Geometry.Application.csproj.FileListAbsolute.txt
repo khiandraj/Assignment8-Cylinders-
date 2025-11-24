@@ -1,0 +1,15 @@
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/bin/Debug/net9.0/Geometry.Application.deps.json
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/bin/Debug/net9.0/Geometry.Application.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/bin/Debug/net9.0/Geometry.Application.pdb
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/bin/Debug/net9.0/Geometry.Domain.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/bin/Debug/net9.0/Geometry.Domain.pdb
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/Geometry.Application.csproj.AssemblyReference.cache
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/Geometry.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/Geometry.Application.AssemblyInfoInputs.cache
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/Geometry.Application.AssemblyInfo.cs
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/Geometry.Application.csproj.CoreCompileInputs.cache
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/Geometry.76AE1894.Up2Date
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/Geometry.Application.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/refint/Geometry.Application.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/Geometry.Application.pdb
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/ref/Geometry.Application.dll
