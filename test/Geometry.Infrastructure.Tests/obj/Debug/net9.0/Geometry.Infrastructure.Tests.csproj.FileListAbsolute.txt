@@ -152,3 +152,4 @@
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/test/Geometry.Infrastructure.Tests/obj/Debug/net9.0/Geometry.Infrastructure.Tests.pdb
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/test/Geometry.Infrastructure.Tests/obj/Debug/net9.0/Geometry.Infrastructure.Tests.genruntimeconfig.cache
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/test/Geometry.Infrastructure.Tests/obj/Debug/net9.0/ref/Geometry.Infrastructure.Tests.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/test/Geometry.Infrastructure.Tests/obj/Debug/net9.0/Geometry.Infrastructure.Tests.sourcelink.json

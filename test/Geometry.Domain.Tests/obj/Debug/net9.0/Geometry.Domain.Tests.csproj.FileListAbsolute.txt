@@ -99,3 +99,4 @@
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/test/Geometry.Domain.Tests/obj/Debug/net9.0/Geometry.Domain.Tests.pdb
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/test/Geometry.Domain.Tests/obj/Debug/net9.0/Geometry.Domain.Tests.genruntimeconfig.cache
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/test/Geometry.Domain.Tests/obj/Debug/net9.0/ref/Geometry.Domain.Tests.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/test/Geometry.Domain.Tests/obj/Debug/net9.0/Geometry.Domain.Tests.sourcelink.json

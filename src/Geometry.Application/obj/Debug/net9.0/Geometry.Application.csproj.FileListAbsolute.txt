@@ -13,3 +13,4 @@
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/refint/Geometry.Application.dll
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/Geometry.Application.pdb
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/ref/Geometry.Application.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Application/obj/Debug/net9.0/Geometry.Application.sourcelink.json

@@ -13,3 +13,4 @@
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/refint/Geometry.Infrastructure.dll
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.pdb
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/ref/Geometry.Infrastructure.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Infrastructure/obj/Debug/net9.0/Geometry.Infrastructure.sourcelink.json

@@ -1,15 +1,25 @@
 using Geometry.Application;
 using Geometry.Domain.CubeModel;
+using Geometry.Domain.Cylinder;  // ADD THIS
 using Geometry.Infrastructure.Persistence.EFCore;
+using Geometry.Presentation.CylinderApi.Controllers;  // ADD THIS
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
-
 builder.Services.AddControllers();
+
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
+
+// Register Cube services
+builder.Services.AddScoped<ICubeRepository, CubeRepository>();
+builder.Services.AddScoped<CubeService>();
+
+// Register Cylinder services
+builder.Services.AddScoped<ICylinderRepository, CylinderRepository>();
+builder.Services.AddScoped<CylinderService>();
 
 // Add Swagger/OpenAPI UI
 builder.Services.AddEndpointsApiExplorer();
@@ -17,9 +27,9 @@ builder.Services.AddSwaggerGen(c =>
 {
     c.SwaggerDoc("v1", new Microsoft.OpenApi.Models.OpenApiInfo
     {
-        Title = "Cube API",
+        Title = "Geometry API",
         Version = "v1",
-        Description = "A REST API for managing cube geometric entities.",
+        Description = "A REST API for managing geometric entities.",
         Contact = new Microsoft.OpenApi.Models.OpenApiContact
         {
             Name = "Geometry API Support"
@@ -41,12 +51,6 @@ else
     builder.Services.AddDbContext<GeometryDbContext>(options =>
         options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 }
-
-// Register repository implementation
-builder.Services.AddScoped<ICubeRepository, CubeRepository>();
-
-// Register application services
-builder.Services.AddScoped<CubeService>();
 
 var app = builder.Build();
 
@@ -86,7 +90,7 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI(c =>
     {
-        c.SwaggerEndpoint("/swagger/v1/swagger.json", "Cube API v1");
+        c.SwaggerEndpoint("/swagger/v1/swagger.json", "Geometry API v1");
         c.RoutePrefix = "swagger"; // Swagger UI will be available at /swagger
     });
 }

@@ -9,3 +9,4 @@
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/obj/Debug/net9.0/refint/Geometry.Domain.dll
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/obj/Debug/net9.0/Geometry.Domain.pdb
 /Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/obj/Debug/net9.0/ref/Geometry.Domain.dll
+/Users/koolkhii/Desktop/Programming/C#/Projects /Assignment8/src/Geometry.Domain/obj/Debug/net9.0/Geometry.Domain.sourcelink.json
